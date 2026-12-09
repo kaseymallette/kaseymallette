@@ -1,16 +1,53 @@
-## Hi there 👋
+# 🧪 Kasey Mallette’s AI Lab
 
-<!--
-**kaseymallette/kaseymallette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent AI Research Engineer**
 
-Here are some ideas to get you started:
+[🎧 Wax Weekly](https://waxweekly.com/) · [📄 Publication](https://doi.org/10.59455/jomes.2022.6.2)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · SQL · TypeScript · React · PySpark · Databricks
+
+I build systems, design experiments, and investigate the philosophical questions that emerge from working with AI. My background spans mathematics, philosophy of mind, and applied machine learning.
+
+This is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, conversational model behavior, literacy research, and computational approaches to music.
+
+## 🔬 What I’m Working On
+
+### 📚 [HITL Research Agent](https://github.com/kaseymallette/hitl-research-agent)
+
+**What does it mean for AI to conduct research?**
+
+I started building an autonomous research agent and ended up investigating the philosophical assumptions underneath it. Six studies connect experiments on close reading, retrieval, model judgments, and evidence coverage with questions about epistemic authority, meaning-making, and subjectivity.
+
+**🚧 On my desk:** Study V—compiling sources in analytic philosophy of mind, with plans to build a computational concept map using **graph neural networks**. Representation, qualia, phenomenal character, intentionality, consciousness: plenty to untangle.
+
+### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
+
+**You say “I know.” Do you, though?**
+
+An original 18-section constitution brings epistemology, ethics, and pragmatics into research on conversational AI. The project investigates knowledge claims, agreement, expressed certainty, and users’ authority over their own experiences.
+
+**🚧 On my desk:** Experiment 1.1, **The Ontology of Knowing**—investigating how small language models respond to opposing opinions and use expressions such as “I know.” Constitutional training and representational interventions are on the research roadmap.
+
+### 📖 [Science of Reading Atlas](https://github.com/kaseymallette/science-of-reading-atlas)
+
+**One phrase. Many sources. What does “science of reading” mean across them?**
+
+A collaboration with my mother, a professor of reading and literacy, combining literacy scholarship with computational text analysis. We compare representations across scholarly research, commentary, legislation, state literacy guidance, and education journalism.
+
+**🚧 On our desk:** Revising source screening to use **Python and NLP** instead of a language model as reviewer, and adding a **social media corpus**.
+
+**🌺 Out in the world:** My mother recently presented on the science of reading at the **Literacy Research Association conference in Hawaii**!
+
+### 🎧 [Wax](https://github.com/kaseymallette/wax)
+
+**Every song deserves its moment. The order matters.**
+
+A local-first music app that turns my curated collections into seven daily playlists using clustering, sequencing, interactive maps, and Spotify publishing. Built with **React, TypeScript, and Express**.
+
+**🚧 On my desk:** Building **supervised playlists** because the current algorithm’s ordering needs work. I’m creating examples of how I arrange songs so future sequencing can reflect my approach to progression, transitions, and the listening journey.
+
+**▶️ Press play:** [Wax Weekly](https://waxweekly.com/)
+
+---
+
+*Research in progress. Human judgment involved. Playlist order taken personally.*
