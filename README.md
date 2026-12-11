@@ -6,9 +6,17 @@
 
 **Stack:** Python · SQL · TypeScript · React · PySpark · Databricks
 
-I build systems, design experiments, and investigate the philosophical questions that emerge from working with AI. My background spans mathematics, philosophy of mind, and applied machine learning.
+## 🎯 Research Agenda
 
-This is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, conversational model behavior, literacy research, and computational approaches to music.
+**Can we build more trustworthy AI through a deeper understanding of artificial intelligence?**
+
+I investigate how AI systems represent information, generate judgments, and interact with humans. Through philosophical inquiry, mathematical modeling, and empirical experimentation, I aim to understand these systems and translate that understanding into improvements in their design and behavior.
+
+## About Me
+
+I'm an independent AI research engineer with a background in mathematics, philosophy of mind, and five years of professional experience in applied machine learning.
+
+This lab is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, conversational model behavior, literacy research, and computational approaches to music.
 
 ## 🔬 What I’m Working On
 
