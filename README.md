@@ -8,9 +8,13 @@
 
 ## 🎯 Research Agenda
 
-**Can we build more trustworthy AI through a deeper understanding of artificial intelligence?**
+**Can we develop artificial intelligence around its own computational capacities rather than the imitation of human cognition?**
 
-I investigate how AI systems represent information, generate judgments, and interact with humans. Through philosophical inquiry, mathematical modeling, and empirical experimentation, I aim to understand these systems and translate that understanding into improvements in their design and behavior.
+Generative AI has revealed remarkable computational capabilities, but the emergence of these capabilities does not establish that generative architectures are the optimal foundation for artificial intelligence.
+
+My research investigates whether understanding, formalizing, and deliberately engineering these computational capabilities can lead to more trustworthy AI systems whose internal processes can be examined and evaluated independently of their linguistic outputs.
+
+Through philosophy, mathematics, and empirical experimentation, I aim to explore alternative approaches to AI architecture that preserve the capabilities of generative AI without making generation the governing mechanism of artificial intelligence.
 
 ## About Me
 
