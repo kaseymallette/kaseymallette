@@ -10,11 +10,11 @@
 
 **Can we develop artificial intelligence around its own computational capacities rather than the imitation of human cognition?**
 
-Generative AI has revealed remarkable computational capacities through large-scale training. However, the emergence of intelligent behavior does not establish that generative architectures are the optimal foundation for artificial intelligence. Reliance on prediction undermines trustworthiness when linguistic outputs cannot be independently verified against the underlying computation.
+Generative AI has revealed remarkable computational capacities through large-scale training. However, the emergence of intelligent behavior does not establish that generative architectures are the optimal foundation for artificial intelligence. Reliance on prediction presents challenges to trustworthiness when linguistic outputs cannot be independently verified against the underlying computation.
 
-My research investigates whether a deeper understanding of computational representation can provide a mathematical foundation for deliberately engineering artificial intelligence whose internal processes are accessible to independent scrutiny.
+My research investigates the internal representations and computational processes of generative AI through philosophical inquiry and empirical experimentation. I seek to determine whether these computational capacities can be formally characterized and deliberately engineered into alternative AI architectures.
 
-Drawing on philosophy and mathematics, I aim to develop and empirically evaluate alternative approaches to AI architecture that retain the benefits of generation without making it the governing mechanism of artificial intelligence.
+The objective is to empirically evaluate whether such architectures can improve reliability and interpretability while retaining the benefits of generation.
 
 ## About Me
 
