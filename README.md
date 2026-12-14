@@ -16,6 +16,16 @@ My research investigates the internal representations and computational processe
 
 The objective is to empirically evaluate whether these mechanisms can improve reliability and interpretability while retaining the benefits of generation.
 
+## 🔍 Research Motivation
+
+My focus on AI safety emerged from two years of systematic daily testing across commercial applications, API implementations, and locally deployed models, where I have encountered persistent problems that warrant investigation at the architectural level.
+
+We use language to express our thoughts, knowledge, beliefs, and experiences. In training AI on human language, we have trained it to speak as though it has thoughts, knowledge, beliefs, and experiences of its own. It imitates subjectivity without being a subject. This presents both an epistemological and an ontological problem with implications for AI safety.
+
+My research investigates the extent to which these problems can be addressed through constitutional training and whether more fundamental interventions in the model’s latent representations are necessary.
+
+This question becomes increasingly important as AI decentralizes. Independently deployable models may operate without the additional safeguards provided by commercial applications. If problematic behaviors originate in the model’s underlying computation, to what extent can safety be engineered into the model itself?
+
 ## About Me
 
 I'm an independent AI research engineer with a background in mathematics, philosophy of mind, and five years of professional experience in applied machine learning.
