@@ -2,9 +2,26 @@
 
 **Independent AI Research Engineer**
 
-[🎧 Wax Weekly](https://waxweekly.com/) · [📄 Publication](https://doi.org/10.59455/jomes.2022.6.2)
+*Testing what AI says against what it does.*
 
-**Stack:** Python · SQL · TypeScript · React · PySpark · Databricks
+[![Wax Weekly](https://img.shields.io/badge/Wax%20Weekly-8e2c48?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PGNpcmNsZSBjeD0nMTYnIGN5PScxNicgcj0nMTQnIGZpbGw9JyMyNDFmMWEnLz48Y2lyY2xlIGN4PScxNicgY3k9JzE2JyByPSc5JyBmaWxsPSdub25lJyBzdHJva2U9JyNiMzQwMmEnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGNpcmNsZSBjeD0nMTYnIGN5PScxNicgcj0nMycgZmlsbD0nI2U4ZGRjOScvPjwvc3ZnPg==)](https://waxweekly.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-PROFILE/)
+[![Publication](https://img.shields.io/badge/Publication-555555?style=for-the-badge&logo=doi&logoColor=white)](https://doi.org/10.59455/jomes.2022.6.2)
+
+
+
+
+**Stack:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+**ML & Research:**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ## 🎯 Research Agenda
 
