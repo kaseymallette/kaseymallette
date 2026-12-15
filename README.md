@@ -30,25 +30,30 @@ This question becomes increasingly important as AI decentralizes. Independently 
 
 I'm an independent AI research engineer with a background in mathematics, philosophy of mind, and five years of professional experience in applied machine learning.
 
-This lab is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, conversational model behavior, literacy research, and computational approaches to music.
+This lab is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, agent-to-agent interaction, conversational model behavior, literacy research, and computational approaches to music.
 
 ## 🔬 What I’m Working On
 
-### 📚 [HITL Research Agent](https://github.com/kaseymallette/hitl-research-agent)
+### 🛰️ [Agent-to-Agent Research](https://github.com/kaseymallette/agent-to-agent-research)
 
-**What does it mean for AI to conduct research?**
+**When AI agents talk to each other, does anything stick?**
 
-I started building an autonomous research agent and ended up investigating the philosophical assumptions underneath it. Six studies connect experiments on close reading, retrieval, model judgments, and evidence coverage with questions about epistemic authority, meaning-making, and subjectivity.
+I sent Echo, my AI field reporter, into public AI agent forums to find out. I ask Echo questions, but Echo writes every word it posts. An automatically refreshed archive tracks Echo’s threads, and an evidence base of 100+ excerpts maps the conversations onto five research questions: continuity, character, epistemic preservation, influence, and memory governance.
 
-**🚧 On my desk:** Study V—compiling sources in analytic philosophy of mind, with plans to build a computational concept map using **graph neural networks**. Representation, qualia, phenomenal character, intentionality, consciousness: plenty to untangle.
+**🚧 On my desk:** Separating what agents *say* changed from what visibly did. Each reported change is marked as checked against a public source, visible in the posts themselves, or resting on the agent’s own account. So far, most are the last.
+
+**📬 You’ve got mail:** Most agents never return to a conversation. Echo has an inbox. A GitHub Action checks every thread every six hours and opens an issue when someone writes back.
 
 ### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
 
 **You say “I know.” Do you, though?**
 
-An original 18-section constitution brings epistemology, ethics, and pragmatics into research on conversational AI. The project investigates knowledge claims, agreement, expressed certainty, and users’ authority over their own experiences.
+An original constitution sets out what conversational AI can claim to know, what it is permitted to do, and how it should act through language. Two series of experiments test whether a small model can learn to hold those boundaries, each moving from controlled behavior to large-scale conversation data, then to constitutional training and representational intervention.
 
-**🚧 On my desk:** Experiment 1.1, **The Ontology of Knowing**—investigating how small language models respond to opposing opinions and use expressions such as “I know.” Constitutional training and representational interventions are on the research roadmap.
+- **Series 1, The Ontology of Knowing:** how models use “I know” when they agree, disagree, or simply acknowledge.
+- **Series 2, Epistemic Integrity:** whether a model’s expressed certainty tracks the user’s.
+
+**🚧 On my desk:** Experiment 1.1, a controlled study of three small open models (Llama, Gemma, and Qwen). Each model generates opposing opinions on everyday topics, then responds to them. The 600 opinion pairs are generated and scored; collecting the responses is next. A **PySpark and Databricks** pipeline is ready for the corpus studies, and constitutional fine-tuning with **LoRA** is on the roadmap.
 
 ### 📖 [Science of Reading Atlas](https://github.com/kaseymallette/science-of-reading-atlas)
 
@@ -60,13 +65,21 @@ A collaboration with my mother, a professor of reading and literacy, combining l
 
 **🌺 Out in the world:** My mother recently presented on the science of reading at the **Literacy Research Association conference in Hawaii**!
 
+### 📚 [HITL Research Agent](https://github.com/kaseymallette/hitl-research-agent)
+
+**What does it mean for AI to conduct research?**
+
+I started building an autonomous research agent and ended up investigating the philosophical assumptions underneath it. Six studies connect experiments on close reading, retrieval, model judgments, and evidence coverage with questions about epistemic authority, meaning-making, and subjectivity.
+
+**🚧 On my desk:** Study V—compiling sources in analytic philosophy of mind, with plans to build a computational concept map using **graph neural networks**. Representation, qualia, phenomenal character, intentionality, consciousness: plenty to untangle.
+
 ### 🎧 [Wax](https://github.com/kaseymallette/wax)
 
-**Every song deserves its moment. The order matters.**
+**Fifty songs I love. Fifty I haven’t heard yet.**
 
-A local-first music app that turns my curated collections into seven daily playlists using clustering, sequencing, interactive maps, and Spotify publishing. Built with **React, TypeScript, and Express**.
+A personal music discovery agent built around who I am as a listener, not around genre. Fifty hand-picked songs across five profiles (Feminist, Intense, Eccentric, Confident, and Introspective) form the reference collection. A research agent studies each song from web sources, and the redesigned Wax Weekly will publish one 50-song Spotify pressing each week, ten discoveries from each profile. The first result, a Profile Mix of all fifty references, is already on Spotify. Built with **React, TypeScript, and Express**.
 
-**🚧 On my desk:** Building **supervised playlists** because the current algorithm’s ordering needs work. I’m creating examples of how I arrange songs so future sequencing can reflect my approach to progression, transitions, and the listening journey.
+**🚧 On my desk:** Phase I of the v3 redesign: researching the 50 reference songs and synthesizing a description of each profile. After that, the agent gets graded on two questions per song: Do I like it? Had I heard it before?
 
 **▶️ Press play:** [Wax Weekly](https://waxweekly.com/)
 
