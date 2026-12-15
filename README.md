@@ -12,7 +12,7 @@
 
 Generative AI has revealed remarkable computational capacities through large-scale training. However, the emergence of intelligent behavior does not establish that generative architectures are the optimal foundation for artificial intelligence. Reliance on prediction presents challenges to trustworthiness when linguistic outputs cannot be independently verified against the underlying computation.
 
-My research investigates the internal representations and computational processes of generative AI through philosophical inquiry and empirical experimentation. I seek to determine whether these computational capacities can be formally characterized and developed as mechanisms whose operations can be evaluated through measurable properties that are independent of, and may contradict, the model's linguistic outputs.
+My research investigates the internal representations and computational processes of generative AI through philosophical inquiry and empirical experimentation. I seek to determine whether these computational capacities can be formally characterized and developed as mechanisms whose operations can be evaluated through measurable properties that are independent of, and may contradict, the model’s linguistic outputs.
 
 The objective is to empirically evaluate whether these mechanisms can improve reliability and interpretability while retaining the benefits of generation.
 
@@ -28,7 +28,7 @@ This question becomes increasingly important as AI decentralizes. Independently 
 
 ## About Me
 
-I'm an independent AI research engineer with a background in mathematics, philosophy of mind, and five years of professional experience in applied machine learning.
+I’m an independent AI research engineer with a background in mathematics, philosophy of mind, and five years of professional experience in applied machine learning.
 
 This lab is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, agent-to-agent interaction, conversational model behavior, literacy research, and computational approaches to music.
 
