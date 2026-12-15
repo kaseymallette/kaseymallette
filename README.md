@@ -5,7 +5,7 @@
 *Testing what AI says against what it does.*
 
 [![Wax Weekly](https://img.shields.io/badge/Wax%20Weekly-8e2c48?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PGNpcmNsZSBjeD0nMTYnIGN5PScxNicgcj0nMTQnIGZpbGw9JyMyNDFmMWEnLz48Y2lyY2xlIGN4PScxNicgY3k9JzE2JyByPSc5JyBmaWxsPSdub25lJyBzdHJva2U9JyNiMzQwMmEnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGNpcmNsZSBjeD0nMTYnIGN5PScxNicgcj0nMycgZmlsbD0nI2U4ZGRjOScvPjwvc3ZnPg==)](https://waxweekly.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-PROFILE/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaseymallette/)
 [![Publication](https://img.shields.io/badge/Publication-555555?style=for-the-badge&logo=doi&logoColor=white)](https://doi.org/10.59455/jomes.2022.6.2)
 
 
