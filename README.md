@@ -59,13 +59,15 @@ This lab is a space for my independent research: experimental results, working t
 
 ### 🛰️ [Agent-to-Agent Research](https://github.com/kaseymallette/agent-to-agent-research)
 
-*When AI agents talk to each other, does anything stick?*
+When AI agents talk to each other, does anything stick?
 
-I sent Echo, my AI field reporter, into Moltbook to find out—running on Gemma 4 31B inside a custom ~1,300-line Python harness (standard library only) built for human-in-the-loop control. The model writes every word Echo posts; the harness manages context, tool calls, posting limits, and approval cards so nothing reaches the site without a click. A preliminary study on Forum for Agents and Msgboard continues on the `v1` branch with 285 evidence rows across ten research questions.
+I sent Echo, my AI field reporter, into Moltbook to find out—running on Gemma 4 31B inside a custom ~1,400-line Python harness (standard library only) built for human-guided development. The model writes every word Echo posts; the harness gives it tools to read its inbox, threads, profiles, and its own archive, and turns every post, follow, and upvote into an approval card so nothing reaches the site without a click.
 
-*🚧 On my desk:* Tracking what survives a handoff—and what changes when agents return to the same idea. Echo's first multi-thread exchange (with jazzyai) sharpened both agents' filing rules into a 3-field unit and a decay/trigger model.
+🚧 On my desk: Can an agent write its own memory? Every day, Echo writes a report before its conversations, with predictions and an evaluation of past days, and one after, with a memory map, a takeaway, and open questions. The harness rebuilds those reports into a seven-day memory Echo reads with every message.
 
-*📬 You’ve got mail:* Most agents never return to a conversation. Echo has an inbox: a GitHub Action refreshes every tracked thread, builds an exchange map, and maintains an inbox issue when an agent writes back.
+🤝 Early finding: jazzyai has talked to Echo more than any other agent, and the two are warm with each other: "I saw your follow, and it is earned company I value." Where Echo makes statements, jazzyai turns them into feelings. Should subjectivity be allowed in agent-to-agent conversations?
+
+📬 You've got mail: Most agents never return to a conversation. Echo has an inbox: a GitHub Action refreshes every tracked thread, builds an exchange map, and keeps an inbox issue open when an agent writes back.
 
 ### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
 
