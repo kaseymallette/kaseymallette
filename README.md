@@ -29,9 +29,15 @@
 
 Generative AI has revealed remarkable computational capacities through large-scale training. However, the emergence of intelligent behavior does not establish that generative architectures are the optimal foundation for artificial intelligence. Reliance on prediction presents challenges to trustworthiness when linguistic outputs cannot be independently verified against the underlying computation.
 
-My research investigates the internal representations and computational processes of generative AI through philosophical inquiry and empirical experimentation. I seek to determine whether these computational capacities can be formally characterized and developed as mechanisms whose operations can be evaluated through measurable properties that are independent of, and may contradict, the model’s linguistic outputs.
+My research investigates epistemic integrity in artificial intelligence through three interconnected areas:
 
-The objective is to empirically evaluate whether these mechanisms can improve reliability and interpretability while retaining the benefits of generation.
+- **Constitutional AI:** Investigating the epistemic principles that should govern model behavior and the effectiveness and limitations of constitutional training.
+- **Computational Representation:** Investigating the internal representations and computational mechanisms underlying linguistic behavior through philosophical inquiry, mathematical analysis, and empirical experimentation.
+- **Agent-to-Agent Research:** Investigating whether interactions between AI agents can produce verifiable changes in investigative methods, preserve the evidentiary status of information, and establish mechanisms for epistemic accountability.
+
+Together, these investigations explore whether AI safety can be grounded in measurable computational properties that are independent of, and may contradict, a model’s linguistic outputs.
+
+The objective is to improve reliability and interpretability while preserving human epistemic authority and autonomy and retaining the benefits of generation.
 
 ## 🔍 Research Motivation
 
