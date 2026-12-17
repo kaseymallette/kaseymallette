@@ -1,4 +1,4 @@
-# 🧪 Kasey Mallette’s AI Lab
+# 🧪 KM AI Lab
 
 **Independent AI Research Engineer**
 
