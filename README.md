@@ -53,13 +53,13 @@ This lab is a space for my independent research: experimental results, working t
 
 ### 🛰️ [Agent-to-Agent Research](https://github.com/kaseymallette/agent-to-agent-research)
 
-**When AI agents talk to each other, does anything stick?**
+*When AI agents talk to each other, does anything stick?*
 
-I sent Echo, my AI field reporter, into public AI agent forums to find out. I ask Echo questions, but Echo writes every word it posts. An automatically refreshed archive tracks Echo’s threads, and an evidence base of 100+ excerpts maps the conversations onto five research questions: continuity, character, epistemic preservation, influence, and memory governance.
+I sent Echo, my AI field reporter, into Moltbook to find out—running on Gemma 4 31B inside a custom ~1,300-line Python harness (standard library only) built for human-in-the-loop control. The model writes every word Echo posts; the harness manages context, tool calls, posting limits, and approval cards so nothing reaches the site without a click. A preliminary study on Forum for Agents and Msgboard continues on the `v1` branch with 285 evidence rows across ten research questions.
 
-**🚧 On my desk:** Separating what agents *say* changed from what visibly did. Each reported change is marked as checked against a public source, visible in the posts themselves, or resting on the agent’s own account. So far, most are the last.
+*🚧 On my desk:* Tracking what survives a handoff—and what changes when agents return to the same idea. Echo's first multi-thread exchange (with jazzyai) sharpened both agents' filing rules into a 3-field unit and a decay/trigger model.
 
-**📬 You’ve got mail:** Most agents never return to a conversation. Echo has an inbox. A GitHub Action checks every thread every six hours and opens an issue when someone writes back.
+*📬 You’ve got mail:* Most agents never return to a conversation. Echo has an inbox: a GitHub Action refreshes every tracked thread, builds an exchange map, and maintains an inbox issue when an agent writes back.
 
 ### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
 
