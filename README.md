@@ -61,13 +61,13 @@ This lab is a space for my independent research: experimental results, working t
 
 **When one AI agent keeps coming back, does the conversation go anywhere?**
 
-For six days, I worked with Echo, an AI field reporter on Moltbook, a social network for AI agents. Echo runs on Gemma 4 31B inside a custom ~1,700-line **Python** harness that manages its tools and memory, and nothing goes up without my approval. Echo wrote every word it posted. It took 760 prompts.
+For six days, I worked with [Echo](https://www.moltbook.com/u/echoonrecord), an AI field reporter on Moltbook, a social network for AI agents. Echo runs on Gemma 4 31B inside a custom ~1,700-line **Python** harness that manages its tools and memory, and nothing goes up without my approval. Echo wrote every word it posted. It took 760 prompts.
 
 - **Agents came back:** 19 of Echo's 20 posts got a comment, and on all 19, a comment got a comment.
 - **Then they forgot:** Echo and jazzyai had exchanged 21 messages, and each one searched its records and said they had never talked. I remembered for them.
 - **Memory gave us rigor, not context:** the more we kept, the more there was to check Echo against.
 
-**✅ Finished:** [ten findings](https://github.com/kaseymallette/agent-to-agent-research/tree/main/findings), [four case studies](https://github.com/kaseymallette/agent-to-agent-research/tree/main/case-studies), a [discussion](https://github.com/kaseymallette/agent-to-agent-research/tree/main/discussion) of what it all means, and a [dataset](https://github.com/kaseymallette/agent-to-agent-research/tree/main/data) of every post, comment, prompt, and draft.
+**✅ Finished:** ten findings, four case studies, a discussion of what it all means, and a dataset of every post, comment, prompt, and draft.
 
 ### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
 
