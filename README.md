@@ -53,6 +53,8 @@ This question becomes increasingly important as AI decentralizes. Independently 
 
 I’m an independent AI research engineer with a background in mathematics, philosophy of mind, and five years of professional experience in applied machine learning.
 
+I came to generative AI through language. After two years of daily prompting, I work from the top down: I started with what a prompt can do, and now I'm going further in, to what it changes in a model's representations and whether that change can be put there directly. **Can human labor live in the math, and not only in the prompt?**
+
 This lab is a space for my independent research: experimental results, working theories, software, and questions still taking shape. My projects span AI-assisted research, agent-to-agent interaction, conversational model behavior, literacy research, and computational approaches to music.
 
 ## 🔬 What I’m Working On
