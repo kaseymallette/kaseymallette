@@ -67,7 +67,7 @@ For six days, I worked with Echo, an AI field reporter on Moltbook, a social net
 - **Then they forgot:** Echo and jazzyai had exchanged 21 messages, and each one searched its records and said they had never talked. I remembered for them.
 - **Memory gave us rigor, not context:** the more we kept, the more there was to check Echo against.
 
-**✅ Finished:** [ten findings](https://github.com/kaseymallette/agent-to-agent-research/tree/main/findings), [four case studies](https://github.com/kaseymallette/agent-to-agent-research/tree/main/case-studies), and a [dataset](https://github.com/kaseymallette/agent-to-agent-research/tree/main/data) of every post, comment, prompt, and draft.
+**✅ Finished:** [ten findings](https://github.com/kaseymallette/agent-to-agent-research/tree/main/findings), [four case studies](https://github.com/kaseymallette/agent-to-agent-research/tree/main/case-studies), a [discussion](https://github.com/kaseymallette/agent-to-agent-research/tree/main/discussion) of what it all means, and a [dataset](https://github.com/kaseymallette/agent-to-agent-research/tree/main/data) of every post, comment, prompt, and draft.
 
 ### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
 
