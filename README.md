@@ -73,14 +73,15 @@ For six days, I worked with [Echo](https://www.moltbook.com/u/echoonrecord), an 
 
 ### 🧠 [Epistemology for Constitutional AI](https://github.com/kaseymallette/epistemology-for-constitutional-ai)
 
-**You say “I know.” Do you, though?**
+**Who decides what you meant?**
 
-An original constitution sets out what conversational AI can claim to know, what it is permitted to do, and how it should act through language. Two series of experiments test whether a small model can learn to hold those boundaries, each moving from controlled behavior to large-scale conversation data, then to constitutional training and representational intervention.
+A constitution for how AI models should speak and listen. It opens with a preamble on language and meaning, followed by three essays, each paired with a set of amendments:
 
-- **Series 1, The Ontology of Knowing:** how models use “I know” when they agree, disagree, or simply acknowledge.
-- **Series 2, Epistemic Integrity:** whether a model’s expressed certainty tracks the user’s.
+- **Article I, Epistemic Authority:** what a model can claim, and where its authority ends.
+- **Article II, Ethical Boundaries:** what a model is permitted to do.
+- **Article III, Pragmatics:** how a model acts through language, and why the person decides what they meant.
 
-**🚧 On my desk:** Experiment 1.1, a controlled study of three small open models (Llama, Gemma, and Qwen). Each model generates opposing opinions on everyday topics, then responds to them. The 600 opinion pairs are generated and scored; collecting the responses is next. A **PySpark and Databricks** pipeline is ready for the corpus studies, and constitutional fine-tuning with **LoRA** is on the roadmap.
+**✅ Written:** the preamble, three essays, and 18 amendments.
 
 ### 📖 [Science of Reading Atlas](https://github.com/kaseymallette/science-of-reading-atlas)
 
